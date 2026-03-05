@@ -1,0 +1,37 @@
+<view class="container">
+  <!-- 顶部装饰 -->
+  <view class="header-decoration"></view>
+  
+  <!-- 主要内容区域 -->
+  <view class="content">
+    <!-- 应用图标 -->
+    <view class="icon-container">
+      <image class="app-icon" src="/images/CIcon.png" mode="aspectFit"></image>
+    </view>
+    
+    <!-- 应用名称 -->
+    <view class="app-name">星河工具盒</view>
+    
+    <!-- 应用介绍 -->
+    <view class="description">
+      <text>一站式鸿蒙开发工具集合</text>
+      <text>OCR识别 · 网络请求 · 二维码生成</text>
+      <text>语音合成 · 便捷实用 · 开源免费</text>
+    </view>
+    
+    <!-- 下载按钮 -->
+    <button class="download-btn" bindtap="handleDownload">
+      <image class="btn-icon" src="/images/AGC-icon.png" mode="aspectFit"></image>
+      <text>前往AppGallery下载</text>
+    </button>
+    
+    <!-- 额外信息 -->
+    <view class="extra-info">
+      <text class="info-text">适用于 HarmonyOS 5.0 及以上版本</text>
+      <text class="info-text">当前版本：v1.7.1.0</text>
+    </view>
+  </view>
+  
+  <!-- 底部装饰 -->
+  <view class="footer-decoration"></view>
+</view>

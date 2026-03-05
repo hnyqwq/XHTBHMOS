@@ -1,5 +1,6 @@
 {
   "pages": [
+    "pages/download/index",
     "pages/index/index",
     "pages/logs/logs"
   ],
