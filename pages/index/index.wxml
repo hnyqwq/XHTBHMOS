@@ -1,27 +1,36 @@
-<!--index.wxml-->
-<scroll-view class="scrollarea" scroll-y type="list">
-  <view class="container">
-    <view class="userinfo">
-      <block wx:if="{{canIUseNicknameComp && !hasUserInfo}}">
-        <button class="avatar-wrapper" open-type="chooseAvatar" bind:chooseavatar="onChooseAvatar">
-          <image class="avatar" src="{{userInfo.avatarUrl}}"></image>
-        </button>
-        <view class="nickname-wrapper">
-          <text class="nickname-label">昵称</text>
-          <input type="nickname" class="nickname-input" placeholder="请输入昵称" bind:change="onInputChange" />
-        </view>
-      </block>
-      <block wx:elif="{{!hasUserInfo}}">
-        <button wx:if="{{canIUseGetUserProfile}}" bindtap="getUserProfile"> 获取头像昵称 </button>
-        <view wx:else> 请使用2.10.4及以上版本基础库 </view>
-      </block>
-      <block wx:else>
-        <image bindtap="bindViewTap" class="userinfo-avatar" src="{{userInfo.avatarUrl}}" mode="cover"></image>
-        <text class="userinfo-nickname">{{userInfo.nickName}}</text>
-      </block>
+<view class="container">
+  <!-- 顶部装饰 -->
+  <view class="header-decoration"></view>
+  
+  <!-- 主要内容区域 -->
+  <view class="content">
+    <!-- 应用图标 -->
+    <view class="icon-container">
+      <image class="app-icon" src="/images/CIcon.png" mode="aspectFit"></image>
     </view>
-    <view class="usermotto">
-      <text class="user-motto">{{motto}}</text>
+    
+    <!-- 应用名称 -->
+    <view class="app-name">星河工具盒</view>
+    
+    <!-- 应用介绍 -->
+    <view class="description">
+      <text>星河工具盒是一款适用于鸿蒙操作系统的便捷分享应用</text>
+      <text>支持链接、文本、图片、视频等多种内容的自定义分享</text>
+      <text>无需依赖第三方应用适配，即可直接通过"碰一碰"或"隔空投送"实现跨设备快速传输</text>
+    </view>
+    
+    <!-- 下载按钮 -->
+    <button class="download-btn" bindtap="handleDownload">
+      <image class="btn-icon" src="/images/AGC-icon.png" mode="aspectFit"></image>
+      <text>前往AppGallery下载</text>
+    </button>
+    
+    <!-- 额外信息 -->
+    <view class="extra-info">
+      <text class="info-text">适用于 HarmonyOS 5.0 及以上版本</text>
     </view>
   </view>
-</scroll-view>
+  
+  <!-- 底部装饰 -->
+  <view class="footer-decoration"></view>
+</view>

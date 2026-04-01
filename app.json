@@ -1,13 +1,13 @@
 {
   "pages": [
-    "pages/download/index",
     "pages/index/index",
+    "pages/webview/webview",
     "pages/logs/logs"
   ],
   "window": {
-    "navigationBarTextStyle": "black",
-    "navigationBarTitleText": "Weixin",
-    "navigationBarBackgroundColor": "#ffffff"
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "星河工具盒",
+    "navigationBarBackgroundColor": "#667eea"
   },
   "style": "v2",
   "componentFramework": "glass-easel",
