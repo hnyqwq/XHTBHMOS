@@ -1,0 +1,10 @@
+# AtomCode agent
+.atomcode/
+
+# OS
+NUL
+Thumbs.db
+.DS_Store
+
+# WeChat DevTools
+project.private.config.json
