@@ -50,3 +50,7 @@
 - 小程序：#小程序://星河工具盒/0YzunOADEuwVWbk
 - HarmonyOS 应用：https://appgallery.huawei.com/app/detail?id=yylx.hny.qwq
 - 代码仓库：https://gitee.com/hnyqwq/XHTBHMOS
+
+## 开源协议
+
+本项目基于 [MIT License](LICENSE) 开源。
