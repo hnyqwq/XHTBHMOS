@@ -49,7 +49,6 @@
 
 ## 相关链接
 
-- 小程序：#小程序://星河工具盒/0YzunOADEuwVWbk
 - HarmonyOS 应用：https://appgallery.huawei.com/app/detail?id=yylx.hny.qwq
 
 ## 开源协议
