@@ -1,4 +1,4 @@
-# 星河工具盒（XHTBHMOS）
+# 星河工具盒HMOS XHTBHMOS
 
 「星河工具盒」微信小程序源码仓库。
 
